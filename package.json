@@ -20,11 +20,11 @@
   "main": "index.js",
   "devDependencies": {
     "@babel/core": "^8.1.2",
-    "@babel/preset-env": "^8.0.7"
+    "@babel/preset-env": "^8.1.4"
   },
   "peerDependencies": {
     "@babel/core": "^8.1.2",
-    "@babel/preset-env": "^8.0.7"
+    "@babel/preset-env": "^8.1.4"
   },
   "engines": {
     "node": "^22.18 || ^24.11 || >=26"
